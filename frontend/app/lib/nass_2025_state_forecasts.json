@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "pulled_at": "2026-04-28T19:24:53.284262+00:00",
+    "raw_records": 20,
+    "year": 2025,
+    "stages_in_order": [
+      "Aug 1",
+      "Sep 1",
+      "Oct 1",
+      "Final"
+    ]
+  },
+  "Colorado": [
+    {
+      "stage": "Aug 1",
+      "usda": 118.0
+    },
+    {
+      "stage": "Sep 1",
+      "usda": 126.0
+    },
+    {
+      "stage": "Final",
+      "usda": 133.0
+    }
+  ],
+  "Iowa": [
+    {
+      "stage": "Aug 1",
+      "usda": 222.0
+    },
+    {
+      "stage": "Sep 1",
+      "usda": 219.0
+    },
+    {
+      "stage": "Final",
+      "usda": 210.0
+    }
+  ],
+  "Missouri": [
+    {
+      "stage": "Aug 1",
+      "usda": 191.0
+    },
+    {
+      "stage": "Sep 1",
+      "usda": 184.0
+    },
+    {
+      "stage": "Final",
+      "usda": 185.0
+    }
+  ],
+  "Nebraska": [
+    {
+      "stage": "Aug 1",
+      "usda": 192.0
+    },
+    {
+      "stage": "Sep 1",
+      "usda": 191.0
+    },
+    {
+      "stage": "Final",
+      "usda": 194.0
+    }
+  ],
+  "Wisconsin": [
+    {
+      "stage": "Aug 1",
+      "usda": 185.0
+    },
+    {
+      "stage": "Sep 1",
+      "usda": 184.0
+    },
+    {
+      "stage": "Final",
+      "usda": 188.0
+    }
+  ]
+}

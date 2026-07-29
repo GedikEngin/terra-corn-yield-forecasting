@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --card: #ffffff;
+  --card-foreground: #171717;
+  --primary: #16a34a;
+  --primary-foreground: #ffffff;
+  --muted: #f3f4f6;
+  --muted-foreground: #6b7280;
+  --border: #e5e7eb;
+  --ring: #16a34a;
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ------------------------------------------------------------------ */
+/* DARK MODE — mirrors the static frontend (Aurum/Land-Use) palette.   */
+/* Toggled by `data-theme="dark"` on <html>, set by ThemeToggle and    */
+/* the inline pre-paint script in layout.tsx.                          */
+/* ------------------------------------------------------------------ */
+:root[data-theme="dark"] {
+  --background: #0d1410;
+  --foreground: #ecdfc8;
+  --card: #141c16;
+  --card-foreground: #ecdfc8;
+  --primary: #d4742a;
+  --primary-foreground: #080c09;
+  --muted: #080c09;
+  --muted-foreground: #9ea394;
+  --border: #26302a;
+  --ring: #d4742a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 200ms, color 200ms;
+}
+
+/* Tailwind utility overrides for dark mode. The Aurum page uses fixed
+   light-palette classes (bg-white, text-gray-900, etc.) directly, so
+   we re-skin those classes when the dark theme is active. !important
+   beats Tailwind's utility specificity. */
+:root[data-theme="dark"] .bg-white       { background-color: #141c16 !important; }
+:root[data-theme="dark"] .bg-gray-50     { background-color: #0d1410 !important; }
+:root[data-theme="dark"] .bg-gray-100    { background-color: #1a221d !important; }
+:root[data-theme="dark"] .bg-gray-200    { background-color: #26302a !important; }
+:root[data-theme="dark"] .bg-gray-300    { background-color: #2e392f !important; }
+:root[data-theme="dark"] .bg-gray-400    { background-color: #3a463c !important; }
+
+:root[data-theme="dark"] .text-gray-900  { color: #ecdfc8 !important; }
+:root[data-theme="dark"] .text-gray-800  { color: #ecdfc8 !important; }
+:root[data-theme="dark"] .text-gray-700  { color: #d6cdb6 !important; }
+:root[data-theme="dark"] .text-gray-600  { color: #9ea394 !important; }
+:root[data-theme="dark"] .text-gray-500  { color: #9ea394 !important; }
+:root[data-theme="dark"] .text-gray-400  { color: #6e7569 !important; }
+:root[data-theme="dark"] .text-gray-300  { color: #5a6158 !important; }
+:root[data-theme="dark"] .text-gray-200  { color: #5a6158 !important; }
+
+:root[data-theme="dark"] .border-gray-50,
+:root[data-theme="dark"] .border-gray-100,
+:root[data-theme="dark"] .border-gray-200 { border-color: #26302a !important; }
+:root[data-theme="dark"] .border-gray-300 { border-color: #2e392f !important; }
+:root[data-theme="dark"] .border-gray-400 { border-color: #3a463c !important; }
+:root[data-theme="dark"] .border-gray-500,
+:root[data-theme="dark"] .border-gray-700,
+:root[data-theme="dark"] .border-gray-800 { border-color: #4a564b !important; }
+
+/* Light-tinted accent backgrounds → dim dark-tinted equivalents. */
+:root[data-theme="dark"] .bg-green-50    { background-color: rgba(22,163,74,0.10)  !important; }
+:root[data-theme="dark"] .bg-emerald-50  { background-color: rgba(16,185,129,0.10) !important; }
+:root[data-theme="dark"] .bg-blue-50     { background-color: rgba(59,130,246,0.10) !important; }
+:root[data-theme="dark"] .bg-purple-50   { background-color: rgba(168,85,247,0.10) !important; }
+:root[data-theme="dark"] .bg-red-50      { background-color: rgba(220,38,38,0.10)  !important; }
+:root[data-theme="dark"] .bg-yellow-50   { background-color: rgba(202,138,4,0.10)  !important; }
+:root[data-theme="dark"] .bg-orange-100  { background-color: rgba(212,116,42,0.15) !important; }
+
+:root[data-theme="dark"] .border-green-200   { border-color: rgba(22,163,74,0.35)  !important; }
+:root[data-theme="dark"] .border-emerald-200 { border-color: rgba(16,185,129,0.35) !important; }
+:root[data-theme="dark"] .border-blue-200    { border-color: rgba(59,130,246,0.35) !important; }
+:root[data-theme="dark"] .border-purple-200  { border-color: rgba(168,85,247,0.35) !important; }
+:root[data-theme="dark"] .border-red-200     { border-color: rgba(220,38,38,0.35)  !important; }
+:root[data-theme="dark"] .border-yellow-200  { border-color: rgba(202,138,4,0.35)  !important; }
+
+/* Lift the green-700 link/text used on white backgrounds so it stays
+   readable on dark. The static site reads green for hits / orange for
+   accents — keep green here to preserve Aurum's identity. */
+:root[data-theme="dark"] .text-green-700 { color: #6fa25a !important; }
+:root[data-theme="dark"] .text-green-800 { color: #6fa25a !important; }
+:root[data-theme="dark"] .text-emerald-700 { color: #6fa25a !important; }
+:root[data-theme="dark"] .text-emerald-800 { color: #6fa25a !important; }

@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "pulled_at": "2026-04-28T20:36:43.221207+00:00",
+    "year": 2025,
+    "stages_in_order": [
+      "Final"
+    ],
+    "n_counties": 0,
+    "n_missing": 0,
+    "status": "pending_usda_publication",
+    "note": "NASS county-level final yields for 2025 are not yet in QuickStats. USDA typically publishes them May\u2013June following the crop year. Re-run this script then to populate the UI's USDA-vs-model county comparison."
+  }
+}
